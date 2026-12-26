@@ -36,7 +36,7 @@
 </form>
 <script>
 (() => {
-    const SAL = 'Jeuq077FkuEcG/JXGpR2IQ==', VUELTAS = 600000, GUARDADA = 'robinArrowLlave', $ = id => document.getElementById(id);
+    const SAL = 'LzhL3ohdPpPxgoVBTF24GA==', VUELTAS = 600000, GUARDADA = 'robinArrowLlave', $ = id => document.getElementById(id);
     const bytes = t => Uint8Array.from(atob(t), c => c.charCodeAt(0)), texto = b => btoa(String.fromCharCode(...new Uint8Array(b)));
     if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
     const datos = fetch('juego.bin').then(r => { if (!r.ok) throw Error('red'); return r.arrayBuffer(); });
